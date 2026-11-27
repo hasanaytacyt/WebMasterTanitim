@@ -1,3 +1,4 @@
+
 const gif = document.getElementById('gif');
 const mediaSection = document.getElementById('medya');
 
